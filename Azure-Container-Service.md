@@ -1,6 +1,7 @@
 【[Azure Container Service](https://azure.microsoft.com/ja-jp/services/container-service/)】
 
 **目的**
+
 コンテナー化されたアプリケーションを実行するように事前構成されている仮想マシンのクラスターを作成
 
 **メモ**
