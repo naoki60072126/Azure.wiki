@@ -9,10 +9,13 @@ Backupより復元したvmのネットワークインターフェイスの付け
 powershellにて実施
 
 > $vmName = "仮想マシン名"
+
 > $resourceGroupName = "リソースグループ名"
+
 > $nicName = "付け替えたいネットワークインターフェイス名"
 
 > $vm = Get-AzureRmVM -Name $vmName -ResourceGroupName $resourceGroupName
+
 > $nic = Get-AzureRmNetworkInterface -Name $nicName -ResourceGroupName $resourceGroupName
 
 > $vm.NetworkProfile.NetworkInterfaces[0].Id = $nic.Id
