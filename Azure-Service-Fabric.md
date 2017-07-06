@@ -18,7 +18,12 @@ Service Fabricができること
 
 **作成手順（途中）**
 
-> あ
+事前準備
+> #Azure ログイン
+Login-AzureRmAccount
+
+#使用するサブスクリプション
+Get-AzureRmSubscription
 
 
 
