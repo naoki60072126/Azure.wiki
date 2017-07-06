@@ -20,13 +20,20 @@ Service Fabricができること
 
 事前準備
 > #Azure ログイン
-Login-AzureRmAccount
+> Login-AzureRmAccount
 
-#使用するサブスクリプション
-Get-AzureRmSubscription
+> #使用するサブスクリプション
+> Get-AzureRmSubscription
 
+Key Vault 作成
+> #リソース グループの作成
+> New-AzureRmResourceGroup -Name serfab-keyvault -Location 'West US'
 
-
+{code}
+New-AzureRmKeyVault -VaultName 'myvault' -ResourceGroupName 'serfab-keyvault' -Location 'West US' -EnabledForDeployment
+{/code}
+下記メッセージが返され失敗する
+{code}
 
 **参考資料**
 【[Cloud Services と Service Fabric の違い](https://docs.microsoft.com/ja-jp/azure/service-fabric/service-fabric-cloud-services-migration-differences)】
